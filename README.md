@@ -1,6 +1,5 @@
 # 🤖 Tradutor de Libras (Classificação de Imagens)
 
-[![Status do Projeto](https://img.shields.io/badge/Status-Em%20Desenvolvimento-blue)](https://#)
 
 Este projeto é um pipeline de Machine Learning para treinar e avaliar um modelo de visão computacional capaz de reconhecer letras estáticas da **Língua Brasileira de Sinais (Libras)** a partir de imagens.
 
